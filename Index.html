@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Refresco Premium</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Refresco Premium™</h1>
+  <button id="cart-icon">🛒 <span id="cart-count">0</span></button>
+</header>
+
+<section class="product">
+
+  <div class="product-image">
+    <img id="main-image"
+    src="https://i.ibb.co/hJ3bkfmg/Screenshot-20260219-133642-Google.jpg"
+    alt="Suco Premium">
+  </div>
+
+  <div class="product-info">
+    <h2>Suco Natural Energy</h2>
+    <p class="price">R$ 14,90</p>
+    <p class="desc">Escolha seu sabor favorito.</p>
+
+    <div class="flavors">
+      <button onclick="changeImage('https://i.ibb.co/hJ3bkfmg/Screenshot-20260219-133642-Google.jpg')">
+        🍊 Laranja
+      </button>
+
+      <button onclick="changeImage('https://i.ibb.co/3mC8ND7H/Screenshot-20260219-133909-Google.jpg')">
+        🍋 Limão
+      </button>
+    </div>
+
+    <button class="add">Adicionar ao Carrinho</button>
+  </div>
+
+</section>
+
+<div id="cart" class="cart">
+  <h3>Carrinho</h3>
+  <p id="cart-items">Nenhum item ainda.</p>
+  <button id="checkout-btn">Finalizar Pedido</button>
+</div>
+
+<!-- FORMULÁRIO -->
+<div id="checkout-form" class="checkout-form">
+  <div class="form-box">
+    <h3>Finalizar Pedido</h3>
+    <input type="text" id="name" placeholder="Nome Completo">
+    <input type="text" id="address" placeholder="Endereço">
+    <input type="tel" id="phone" placeholder="Telefone">
+    <button id="send-order">Enviar Pedido</button>
+    <button id="close-form">Cancelar</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
